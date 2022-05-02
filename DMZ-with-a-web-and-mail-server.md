@@ -18,18 +18,27 @@ or
 vi /etc/examples/httpd.conf
 
 server "www.example.com" {
-  listen on * port 80
-  root "/htdocs/www.example.com"
+ 
+ listen on * port 80
+  
+ root "/htdocs/www.example.com"
+
 }
 
 server "example.com" {
+  
   listen on * port 80
+  
   block return 301 "http://www.example.com$REQUEST_URI"
+
 }
 
-# Include additional MIME types
+ Include additional MIME types
+
 types {
-        include "/usr/share/misc/mime.types"
+        
+       include "/usr/share/misc/mime.types"
+
 }
 
 
