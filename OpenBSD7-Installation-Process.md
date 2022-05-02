@@ -7,8 +7,8 @@ The only difference in this picture is the specific IP addresses.
 
 FW01- 10.200.200.203
 
-DC01- 10.200.200.204
+CLIENT01- 10.200.200.204
 
-WEB01- 192.168.50.10
+DC01- 192.168.50.10
 
 APP01- 192.168.50.20
