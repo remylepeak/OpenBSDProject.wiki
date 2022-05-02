@@ -41,6 +41,9 @@ This is a secure measure that will request for the root password when entering s
 This command disables core dumps, which often contains a lot of sensitive data that also consumes a large amount of disk space. 
 
 
+***
+
+
 ### Hardening SSH Options:
 
 **security/denyhosts:**
@@ -65,6 +68,9 @@ This will enable ssh on boot.
 This will create a public keypair which will be useful for encryption to prevent unprivileged users from reading the raw feed.
 
 
+***
+
+
 ### Hardening Enabled Service Options:
 
 **Local_unbound:**
@@ -81,6 +87,9 @@ This controls the system power utility as well as energy saving.
 
 **dumpdev:**
 This enables crash dumps which is useful when debugging issues, which is why this should always be enabled for examining crash dumps. 
+
+
+***
 
 
 ### Hardening Logging Options:
@@ -108,3 +117,5 @@ chmod 600 /var/log/daemon.log
 **Log_permissions:**
 chmod g-w,o-r /var/log/* && chmod a+r /var/log/wtmp
 
+
+***
