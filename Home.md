@@ -2,7 +2,7 @@
 
 ***
 
-****### Project Description****
+## Project Description
 
 Many people want to learn Linux and other BSD based systems but the documentation can be quite confusing.  Also, documentation is often one-off where how to set up an Apache server in one tutorial uses one domain and network addressing scheme and yet another in a different tutorial.  The Unix Test Lab Guides helps to teach Linux and BSDs in context to creating a small network so the domain, naming conventions for hosts, and IP addressing schemes are related to make it easier to understand how everything works together.
 
