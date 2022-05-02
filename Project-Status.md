@@ -1,1 +1,1 @@
-[This link](https://github.com/users/remylepeak/projects/3)
+[This link](https://github.com/users/remylepeak/projects/3) will show the progress updates throughout the semester, which detail what was happening in regards to this project. Each week, the requirement was to add a security-related tool along with documentation detailing how this was done. 
