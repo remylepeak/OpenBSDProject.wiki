@@ -19,3 +19,13 @@ https://forums.freebsd.org/threads/greenbone-security-assistant-installation-pre
 https://static.open-scap.org/openscap-1.3/oscap_user_manual.html
 
 https://www.open-scap.org/getting-started/
+
+https://www.agix.com.au/nmap-with-vulscan-on-centos-7-or-8-a-short-howto/
+
+https://cromwell-intl.com/open-source/compiling-openvas-on-openbsd.html
+
+https://gnupg.org/software/libgcrypt/index.html
+
+https://www.openbsdhandbook.com/services/webserver/basic_webserver/
+
+https://www.vultr.com/docs/an-openbsd-e-mail-server-using-opensmtpd-dovecot-rspamd-and-rainloop/
