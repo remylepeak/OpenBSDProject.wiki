@@ -48,13 +48,13 @@ types {
 ***
 
 ### Step2
-
+Following the acquisition of the configfile, create the documentroot and check the configuration. 
 
 mkdir -p /var/www/htdocs/www.example.com
 
-# httpd -n
-configuration ok
+httpd -n
 
+configuration ok
 
 
 ***
