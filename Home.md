@@ -1,6 +1,7 @@
 ****Welcome to the OpenBSDProject wiki!****
 
 After proper installation is complete and all of the VM’s are configured, additional services are required to download and install. One is required for each consecutive week. 
+
 Services/Solutions needed:
 Performing a vulnerability scan using OpenVAS on the servers, this must include a credential scan where there is a login to scan the local host.
 Performing a vulnerability scan using Vulscan.
