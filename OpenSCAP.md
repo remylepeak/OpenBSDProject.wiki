@@ -1,15 +1,38 @@
-https://www.open-scap.org/getting-started/
-https://static.open-scap.org/openscap-1.3/oscap_user_manual.html
+## Description
+
+
+Download and configure OpenSCAP for vulnerability scanning and compliance.
+
+
+***
+
+### Step 1
+The first step is to add the OpenSCAP package
 
 su -
 
 pkg_add -v openscap-scanner
+
 oscap --version
 
+
+***
+
+### Step 2
+Oscap does not provide security policies on its own; these will be obtained from a separate package that must also be installed. 
+
 pkg_add -v scap-security-guide
+
 oscap info
 
-$ oscap xccdf eval --datastream-id DS_ID --xccdf-id CREF --results-arf ARF_FILE SOURCE_DATA_STREAM_FILE
+
+***
+
+### Step 3
+After the previous steps are complete, one 
+
+oscap xccdf eval --datastream-id DS_ID --xccdf-id CREF --results-arf ARF_FILE SOURCE_DATA_STREAM_FILE
+
 Where:
 
 DS_ID is the ID of <ds:data-stream> element to be evaluated
