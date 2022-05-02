@@ -6,6 +6,9 @@ When complete, the following picture details how the virtual environment should 
 The only difference in this picture is the specific IP addresses.
 
 FW01- 10.200.200.203
-CLIENT01- 10.200.200.204
+
+DC01- 10.200.200.204
+
 WEB01- 192.168.50.10
-AD01- 192.168.50.20
+
+APP01- 192.168.50.20
