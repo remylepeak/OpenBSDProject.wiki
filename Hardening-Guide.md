@@ -5,7 +5,7 @@ Create a hardening guide for FreeBSD using 30 controls from the CIS benchmark fo
 
 ***
 
-# Hardening Security Options: 
+## Hardening Security Options: 
 Hide_uids:
 This hides any/all processes that are running as separate users in order to prevent any unprivileged users from seeing the processes that are running. This prevents information leakage among other things. 
 Hide_gids:
@@ -30,7 +30,7 @@ echo 'kern.coredump=0' >> /etc/sysctl.conf
 This command disables core dumps, which often contains a lot of sensitive data that also consumes a large amount of disk space. 
 
 
-# Hardening SSH Options:
+## Hardening SSH Options:
 security/denyhosts
 This works with jaild ssh and host sshd without firewall access, which in turn will block ssh access. 
 security/sshguard-pf
