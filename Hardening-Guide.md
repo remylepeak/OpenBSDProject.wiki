@@ -6,6 +6,7 @@ Create a hardening guide for FreeBSD using 30 controls from the CIS benchmark fo
 ***
 
 ## Hardening Security Options: 
+
 ****Hide_uids:****
 This hides any/all processes that are running as separate users in order to prevent any unprivileged users from seeing the processes that are running. This prevents information leakage among other things. 
 
@@ -41,51 +42,69 @@ This command disables core dumps, which often contains a lot of sensitive data t
 
 
 ## Hardening SSH Options:
-security/denyhosts
+
+****security/denyhosts:****
 This works with jaild ssh and host sshd without firewall access, which in turn will block ssh access. 
-security/sshguard-pf
+
+****security/sshguard-pf:****
 This protects hosts from brute force and other ssh attacks using pf.
-security/sshguard-ipfw
+
+****security/sshguard-ipfw:****
 This protects hosts from brute force and other ssh attacks using ipfw.
-security/sshguard-ipfilter
+
+****security/sshguard-ipfilter:****
 This will block and/all SSH login attempts that are abusive in any way, such as brute force or repeated attacks, for example.
-security/sshit
+
+****security/sshit:****
 This will check for SSH/FTP brute force logins and block any given found IP addresses. 
-Echo ‘sshd_enable=”YES”’ >> /etc/rc.conf
+
+****Echo ‘sshd_enable=”YES”’ >> /etc/rc.conf:****
 This will enable ssh on boot.
-Ssh-keygen
+
+****Ssh-keygen:****
 This will create a public keypair which will be useful for encryption to prevent unprivileged users from reading the raw feed.
 
 
 ## Hardening Enabled Service Options:
-Local_unbound
+
+****Local_unbound:****
 This enables the DNS local unbound, which is necessary for a local cache forwarding resolver. 
-Sshd
+
+****Sshd:****
 The Secure Shell daemon is used for remote access using an encrypted connection, and only necessary if remote logins are required. 
-moused
+
+****moused:****
 Will enable or disable the use of a mouse in the command-line system console. 
-powerd
+
+****powerd:****
 This controls the system power utility as well as energy saving. 
-dumpdev
+
+****dumpdev:****
 This enables crash dumps which is useful when debugging issues, which is why this should always be enabled for examining crash dumps. 
 
 
 ## Hardening Logging Options:
-security/aide
+
+****security/aide:****
 Stands for Advanced Intrusion Detection Environment, which acts as a replacement for tripwire. Tripwire is a file integrity checker for UNIX-like systems. 
-security/integrit
+
+****security/integrit:****
 This is a similar tool/program to tripwire and aid, which helps you determine whether or not an intruder has modified the OS system in any way. 
 security/tripwire
 This a tool that can aid admins or privileged users by monitoring a designated set of files for any sort of changes or edits. 
-security/logcheck
+
+****security/logcheck:****
 This helps spot problems and security violations automatically, and will send the summary of the results to you via whatever email is configured with FreeBSD. This will go through the logs for a given period of time to make a report in the areas that are selected. 
-sysutils/vlock
+
+****sysutils/vlock:****
 This is a utility that locks the terminal and can only be unlocked with the user’s password or the root password. 
-ftpd/inetd_information
+
+****ftpd/inetd_information:****
 printf "daemon.debug\t\t\t\t/var/log/daemon.log\n" \ >> /etc/syslog.conf 
 touch /var/log/daemon.log 
 chown root:wheel /var/log/daemon.log 
 chmod 600 /var/log/daemon.log
-Log_permissions
+
+****Log_permissions:****
 chmod g-w,o-r /var/log/* && chmod a+r /var/log/wtmp
 
