@@ -10,9 +10,11 @@ The goal of this project is to recreate documentation to set up an OS, or Base T
 
 After proper installation is complete and all of the VM’s are configured, additional services are required to download and install. One is required for each consecutive week. 
 
+
 ***
 
-Services/Solutions needed:
+
+## Services/Solutions needed:
 
 * Performing a vulnerability scan using OpenVAS on the servers, this must include a credential scan where there is a login to scan the local host.
 
