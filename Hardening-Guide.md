@@ -12,31 +12,31 @@ This hides any/all processes that are running as separate users in order to prev
 ****Hide_gids:****
 This hides any/all processes that are running as separate groups in order to prevent any unprivileged users from seeing the processes that are running by other groups. This prevents information leakage among other things. 
 
-****Hide_jail:
+****Hide_jail:****
 This hides any processes running in jails to prevent unprivileged users to see any/all processes running inside jails. A jail is a result of partition on a FreeBSD OS that has split into many independent mini-systems that all share the same kernel. 
 
-****Read_msgbuf:
+****Read_msgbuf:****
 This disables the kernel log buffer to prevent unprivileged users from being able to read the kernel log message through the buffer by using dmesg(8). 
 
-****Proc_debug:
+****Proc_debug:****
 This allows for many debugging facilities to be disabled, which prevents unprivileged users from a variety of debugging services. 
 
-****Random_pid:
+****Random_pid:****
 This randomizes the PID of newly created processes. 
 
-****Clear_tmp:
+****Clear_tmp:****
 This cleans up the /tmp folder upon boot
 
-****Disable_syslogd:
+****Disable_syslogd:****
 This disables the open syslogd network socket, which prevents the daemon from listening from incoming requests on port 514. 
 
-****Disable_sendmail:
+****Disable_sendmail:****
 This disables the sendmail mail transport agent, if you do not want any mail sent between servers which can cause security issues. 
 
-****Secure_console:
+****Secure_console:****
 This is a secure measure that will request for the root password when entering single-mode. 
 
-****echo 'kern.coredump=0' >> /etc/sysctl.conf:
+****echo 'kern.coredump=0' >> /etc/sysctl.conf:****
 This command disables core dumps, which often contains a lot of sensitive data that also consumes a large amount of disk space. 
 
 
