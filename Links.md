@@ -11,3 +11,5 @@ https://forums.freebsd.org/threads/unofficial-freebsd-security-checklist-links-r
 https://blog.rsisecurity.com/what-are-the-20-cis-critical-security-controls/
 
 https://www.cisecurity.org/unsupported-cis-benchmarks
+
+https://github.com/ethanallis/UTLGCapstone/blob/main/OpenBSD7/networkdiagram.jpg
