@@ -1,0 +1,1 @@
+[This link](https://github.com/ethanallis/UTLGCapstone/blob/main/OpenBSD7/OpenBSD7.adoc) has all of the necessary steps for properly installing and configuring OpenBSD7 on selected Virtual Machines. 
