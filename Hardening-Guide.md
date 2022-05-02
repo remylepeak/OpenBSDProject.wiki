@@ -6,10 +6,10 @@ Create a hardening guide for FreeBSD using 30 controls from the CIS benchmark fo
 ***
 
 ## Hardening Security Options: 
-Hide_uids:
+****Hide_uids:****
 This hides any/all processes that are running as separate users in order to prevent any unprivileged users from seeing the processes that are running. This prevents information leakage among other things. 
 
-****Hide_gids:
+****Hide_gids:****
 This hides any/all processes that are running as separate groups in order to prevent any unprivileged users from seeing the processes that are running by other groups. This prevents information leakage among other things. 
 
 ****Hide_jail:
