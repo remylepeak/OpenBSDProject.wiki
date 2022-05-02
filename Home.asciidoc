@@ -8,7 +8,7 @@ Many people want to learn Linux and other BSD based systems but the documentatio
 
 The goal of this project is to recreate documentation to set up an OS, or Base Test Lab Guides. In this case, we will be using OpenBSD7 as the Base Test Lab Guide. 
 
-After proper installation is complete and all of the VM’s are configured, additional services are required to download and install. One is required for each consecutive week. 
+After proper installation is complete and all of the VM’s are configured, additional services are required to download and install. One is required for each consecutive week and at the end of this project these will all be included with documentation.  
 
 
 ***
