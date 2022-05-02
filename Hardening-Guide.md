@@ -28,7 +28,9 @@ Secure_console
 This is a secure measure that will request for the root password when entering single-mode. 
 echo 'kern.coredump=0' >> /etc/sysctl.conf
 This command disables core dumps, which often contains a lot of sensitive data that also consumes a large amount of disk space. 
-Hardening SSH Options:
+
+
+# Hardening SSH Options:
 security/denyhosts
 This works with jaild ssh and host sshd without firewall access, which in turn will block ssh access. 
 security/sshguard-pf
@@ -43,7 +45,9 @@ Echo ‘sshd_enable=”YES”’ >> /etc/rc.conf
 This will enable ssh on boot.
 Ssh-keygen
 This will create a public keypair which will be useful for encryption to prevent unprivileged users from reading the raw feed.
-Hardening Enabled Service Options:
+
+
+## Hardening Enabled Service Options:
 Local_unbound
 This enables the DNS local unbound, which is necessary for a local cache forwarding resolver. 
 Sshd
@@ -54,7 +58,9 @@ powerd
 This controls the system power utility as well as energy saving. 
 dumpdev
 This enables crash dumps which is useful when debugging issues, which is why this should always be enabled for examining crash dumps. 
-Hardening Logging Options:
+
+
+## Hardening Logging Options:
 security/aide
 Stands for Advanced Intrusion Detection Environment, which acts as a replacement for tripwire. Tripwire is a file integrity checker for UNIX-like systems. 
 security/integrit
